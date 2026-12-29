@@ -1,656 +1,671 @@
 # Technical Interview Questions
 
-1️⃣ What is BIM?
+## What is BIM?
+
 BIM (Building Information Modeling) is a digital representation of physical and functional characteristics of a building used for design, construction and facility management.
 
-2️⃣ Difference between BIM and CAD?  CAD	                                                                                          BIM 2D drawings	                                                                           3D intelligent model No data                                                                                   Data-rich model No coordination	                                                               Multi-discipline coordination
+## Difference Between BIM and CAD
 
-3️⃣ What is LOD in BIM?
+| CAD | BIM |
+| --- | --- |
+| 2D drawings | 3D intelligent model |
+| No attached data | Data-rich model |
+| Limited coordination | Multidisciplinary coordination |
 
-LOD = Level of Development
 
-Examples:
+## What is LOD in BIM?
 
-LOD \| Meaning
-LOD 100 \| Concept DESIGN
-LOD 200 \| Schematic Design (BIM 2D)
-LOD 300 \| Detailed Design (BIM 3D)
-LOD 350 \| Construction and documentation
-LOD 400 \| Fabrication & Assembly (BIM 4D and 5D)
-LOD 500 \| As-Built (BIM 6D and 7D)
+- LOD = Level of Development
 
-LOD 100 - Concept Design
+**Examples:**
+
+| LOD | Meaning |
+| --- | --- |
+| LOD 100 | Concept DESIGN |
+| LOD 200 | Schematic Design (BIM 2D) |
+| LOD 300 | Detailed Design (BIM 3D) |
+| LOD 350 | Construction and documentation |
+| LOD 400 | Fabrication & Assembly (BIM 4D and 5D) |
+| LOD 500 | As-Built (BIM 6D and 7D) |
+
+### LOD 100 - Concept Design
+
 The building 3D model is developed to represent the information on basic level. Thereby, only conceptual model creation is possible in this stage. Parameters like area, height, volume, location and orientation are defined.
 
-LOD 200 - Schematic Design (BIM 2D)
+### LOD 200 - Schematic Design (BIM 2D)
+
 General model where elements are modelled with approximate quantities, size, shape, location and orientation. We can also attach non- geometric information to the model elements.
 
-LOD 300 - Detailed Design (BIM 3D)
+### LOD 300 - Detailed Design (BIM 3D)
+
 Accurate modelling and shop drawings where elements are defined with specific assemblies, precise quantity, size, shape, location and orientation. Here too we can attach non- geometric information to the model elements.
 
-LOD 350 - Construction Documentation
+### LOD 350 - Construction Documentation
+
 It includes model detail and element that represent how building elements interface with various systems and other building elements with graphics and written definitions.
 
-LOD 400 - Fabrication & Assembly (BIM 4D and 5D)
+### LOD 400 - Fabrication & Assembly (BIM 4D and 5D)
+
 Model elements are modelled as specific assemblies, with complete fabrication, assembly, and detailing information in addition to precise quantity, size, shape, location and orientation. Non- geometric information to the model elements can also be attached.
 
-LOD 500 - As-Built (BIM 6D and 7D)
+### LOD 500 - As-Built (BIM 6D and 7D)
+
 Elements are modelled as constructed assemblies for Maintenance and operations. In addition to actual and accurate in size, shape, location, quantity, and orientation, non-geometric information is attached to modelled elements. - Laser scanning of site and rendering to BIM is also one of the services included in this package.
 
-THE PROJECT BASE POINT,INTERNAL ORIGIN AND SURVEY POINT
+## Coordinate Points in Revit
 
-🔷 1. Internal Origin (IO)
+### Internal Origin (IO)
 
-👉 Definition:
+**Definition:**
 The Internal Origin is the fixed, invisible base coordinate system of the Revit model.
 
-👉 Key Points:
+**Key Points:**
 
-It is created automatically when you start a project
-It cannot be moved or deleted
-All geometry in Revit is ultimately calculated from this point
-It ensures model stability and accuracy
+- It is created automatically when you start a project
+- It cannot be moved or deleted
+- All geometry in Revit is ultimately calculated from this point
+- It ensures model stability and accuracy
 
-👉 Interview Line (Best Answer):
+**Interview Line (Best Answer):**
 “Internal Origin is the fixed reference point in Revit that defines the true coordinate system of the model and cannot be modified.”
 
-🔷 2. Project Base Point (PBP)
+### Project Base Point (PBP)
 
-👉 Definition:
+**Definition:**
 The Project Base Point defines the local coordinate system used for modeling and documentation.
 
-👉 Key Points:
+**Key Points:**
 
-Used for setting project coordinates (0,0,0) for working drawings
-Can be moved (clipped/unclipped)
-Helps in relative positioning inside the project
-Usually placed at a logical point like:
-Building corner
-Grid intersection
+- Used for setting project coordinates (0,0,0) for working drawings
+- Can be moved (clipped/unclipped)
+- Helps in relative positioning inside the project
+- Usually placed at a logical point like:
+- Building corner
+- Grid intersection
 
-👉 Clipped vs Unclipped:
+Clipped vs Unclipped:
 
-Clipped ON: Moves the entire model
-Clipped OFF: Moves only the base point (not the model)
+- Clipped ON: Moves the entire model
+- Clipped OFF: Moves only the base point (not the model)
 
-👉 Interview Line:
+**Interview Line:**
 “Project Base Point is used to define the local project coordinate system for modeling and documentation purposes.”
 
-🔷 3. Survey Point (SP)
+### Survey Point (SP)
 
-👉 Definition:
+**Definition:**
 The Survey Point represents the real-world geographic location of the project.
 
-👉 Key Points:
+**Key Points:**
 
-Used for shared coordinates with other disciplines (civil, GIS)
-Defines true north, elevation, and site position
-Important for large projects and multi-model coordination
-Helps link models accurately from different teams
+- Used for shared coordinates with other disciplines (civil, GIS)
+- Defines true north, elevation, and site position
+- Important for large projects and multi-model coordination
+- Helps link models accurately from different teams
 
-👉 Example:
+**Example:**
 
-Real-world coordinates from survey:
-Northing: 1,234,567
-Easting: 345,678
-Elevation: 900 m
+- Real-world coordinates from survey:
+- Northing: 1,234,567
+- Easting: 345,678
+- Elevation: 900 m
 
-👉 Interview Line:
-“Survey Point defines the real-world coordinates of the project and is used for coordination with external models and site data.
+**Interview Line:**
+“Survey Point defines the real-world coordinates of the project and is used for coordination with external models and site data.”
 
-Point \| Purpose \| Can Move? \| Usage
-Internal Origin \| System origin \| ❌ No \| Backend reference
-Project Base Point \| Local project coordinates \| ✅ Yes \| Modeling & drawings
-Survey Point \| Real-world coordinates \| ✅ Yes \| Site & coordination
+| Point | Purpose | Can Move? | Usage |
+| --- | --- | --- | --- |
+| Internal Origin | System origin | ❌ No | Backend reference |
+| Project Base Point | Local project coordinates | ✅ Yes | Modeling & drawings |
+| Survey Point | Real-world coordinates | ✅ Yes | Site & coordination |
 
-🎯 One-Line Combined Answer (Best for Interview)
+### One-Line Interview Answer
 
 “In Revit, the Internal Origin is the fixed system reference, the Project Base Point defines the local project coordinate system, and the Survey Point represents the real-world location used for coordination.”
 
-🚀 Pro Interview Tip (Next Level Answer)
+### Pro Interview Tips
 
-If interviewer goes deeper, say:
+- If interviewer goes deeper, say:
 
 “We should avoid moving Internal Origin.”
 “Use Project Base Point for modeling accuracy.”
 “Use Survey Point when working with shared coordinates or linking models.”
 
-CENTRAL FILE
+## Central Files and Worksharing
 
-🔷 Central File in Revit
+### Central File in Revit
 
-👉 Definition:
+**Definition:**
 A Central File is the main master Revit model stored in a shared location, which allows multiple users to work on the same project simultaneously using worksharing.
 
-🔑 Key Concept
+### 🔑 Key Concept
 
-Central File = Main file (Master Model)
-Team members don’t work directly on it
-They create Local Files from it
+- Central File = Main file (Master Model)
+- Team members don’t work directly on it
+- They create Local Files from it
 
-🔁 How It Works
+### 🔁 How It Works
 
 1. Central file is saved in:
-Server / BIM 360 / shared folder
+- Server / BIM 360 / shared folder
 2. Each user:
-Creates a Local File
-Works on their own copy
+- Creates a Local File
+- Works on their own copy
 3. Changes are:
-Synced back to Central File using:
-👉 Synchronize with Central
+- Synced back to Central File using:
+- Synchronize with Central
 
-🔧 Important Features
+### 🔧 Important Features
 
-✅ Worksharing
+- ✅ Worksharing
 
-Allows multiple users to work together
-Controlled using Worksets
+- Allows multiple users to work together
+- Controlled using Worksets
 
-✅ Worksets
+- ✅ Worksets
 
-Divide model into parts:
-Architecture
-Structure
-MEP
+- Divide model into parts:
+- Architecture
+- Structure
+- MEP
 
-✅ Element Ownership
+- ✅ Element Ownership
 
-When you edit something → you “borrow” it
-Prevents conflicts between users
+- When you edit something → you “borrow” it
+- Prevents conflicts between users
 
-📂 Types of Files
+### Central and Local File Types
 
-File Type \| Purpose
-Central File \| Main shared model
-Local File \| User’s working copy
+| File Type | Purpose |
+| --- | --- |
+| Central File | Main shared model |
+| Local File | User’s working copy |
 
-🚀 Advanced Points (Impress Interviewer)
+### 🚀 Advanced Points (Impress Interviewer)
 
-👉 You can add:
+You can add:
 
 “We should never work directly on the Central File.”
 “Always create a Local File before starting work.”
 “Regular synchronization is important to avoid conflicts.”
 “Central File is essential for BIM collaboration in large projects.”
 
-⚠️ Common Mistakes (Good to Mention)
+### ⚠️ Common Mistakes (Good to Mention)
 
-Editing Central File directly ❌
-Not syncing regularly ❌
-Not relinquishing elements ❌
+- Editing Central File directly ❌
+- Not syncing regularly ❌
+- Not relinquishing elements ❌
 
-🔷 1. Worksets (Full Explanation)
+### Worksets (Full Explanation)
 
-👉 Definition:
+**Definition:**
 Worksets are used in Revit to divide a project into smaller parts so multiple team members can work simultaneously.
 
-🔑 Types of Worksets
+### 🔑 Types of Worksets
 
 1. User Worksets
 
-Created by team members
-Example:
-Architecture
-Structure
-Interiors
+- Created by team members
+**Example:**
+- Architecture
+- Structure
+- Interiors
 
 2. System Worksets (Default)
 
-Shared Levels and Grids
-Project Standards
-Not editable like user worksets
+- Shared Levels and Grids
+- Project Standards
+- Not editable like user worksets
 
-🔧 Key Concepts
+### 🔧 Key Concepts
 
-✅ Element Ownership
+- ✅ Element Ownership
 
-When you edit an element → you own/borrow it
-Others cannot edit until you release it
+- When you edit an element → you own/borrow it
+- Others cannot edit until you release it
 
-✅ Borrowing vs Ownership
+- ✅ Borrowing vs Ownership
 
-Borrowing: Temporary edit
-Ownership: Full control of workset
+- Borrowing: Temporary edit
+- Ownership: Full control of workset
 
-✅ Visibility Control
+- ✅ Visibility Control
 
-Turn worksets ON/OFF to improve performance
+- Turn worksets ON/OFF to improve performance
 
-🔷 1. What is a Central File?
+### What is a Central File?
 
-👉 Answer:
+**Answer:**
 “A Central File in Revit is the main master model stored in a shared location that allows multiple users to collaborate through worksharing.”
 
-🔷 2. What is a Local File?
+### What is a Local File?
 
-👉 Answer:
+**Answer:**
 “A Local File is a copy of the Central File created by each user to work on the project individually, which is later synchronized with the Central File.”
 
-🔷 3. What is Worksharing?
+### What is Worksharing?
 
-👉 Answer:
+**Answer:**
 “Worksharing is a feature in Revit that allows multiple users to work on the same project simultaneously by using a central file and local files.”
 
-🔷 4. What are Worksets?
+### What are Worksets?
 
-👉 Answer:
+**Answer:**
 “Worksets are divisions within a Revit project that split the model into smaller sections, allowing team members to work efficiently by controlling element ownership and visibility.”
 
-🔷 5. Difference Between Central File and Local File
+### Difference Between Central File and Local File
 
-👉 Answer (Best Table Format):
+**Answer (Best Table Format):**
 
-Central File \| Local File
-Main master model \| User’s working copy
-Stored in shared location \| Stored on user’s system
-Used for coordination \| Used for daily work
-Not edited directly \| Edited by users
-Receives all updates \| Sends updates to central
+| Central File | Local File |
+| --- | --- |
+| Main master model | User’s working copy |
+| Stored in shared location | Stored on user’s system |
+| Used for coordination | Used for daily work |
+| Not edited directly | Edited by users |
+| Receives all updates | Sends updates to central |
 
-🔷 1. What is Synchronize with Central?
+### What is Synchronize with Central?
 
-👉 Answer:
+**Answer:**
 “Synchronize with Central is the process of saving your changes from the Local File to the Central File and updating your model with changes made by other users.”
 
-👉 Extra Point:
+Extra Point:
 
-It = Save + Update (both directions)
+- It = Save + Update (both directions)
 
-🔷 2. What is Reload Latest?
+### What is Reload Latest?
 
-👉 Answer:
+**Answer:**
 “Reload Latest updates your Local File with the latest changes from the Central File without saving your own changes.”
 
-👉 Difference Tip:
+Difference Tip:
 
-Reload Latest → Only receive updates
-Sync with Central → Send + Receive updates
+- Reload Latest → Only receive updates
+- Sync with Central → Send + Receive updates
 
-🔷 3. What is Element Borrowing?
+### What is Element Borrowing?
 
-👉 Answer:
+**Answer:**
 “Element borrowing is when a user temporarily takes permission to edit an element owned by another workset or user.”
 
-👉 Example:
+**Example:**
 
-You edit a wall → Revit automatically borrows it for you
+- You edit a wall → Revit automatically borrows it for you
 
-🔷 4. What happens if two users edit the same element?
+### What happens if two users edit the same element?
 
-👉 Answer:
+**Answer:**
 “If two users try to edit the same element, Revit gives editing rights to the first user, and the second user will be blocked and prompted to request permission or wait until the element is released.”
 
-👉 Pro Line:
+Pro Line:
 
 “Revit prevents conflicts using element ownership.”
 
-🔷 5. What is Relinquish?
+### What is Relinquish?
 
-👉 Answer:
+**Answer:**
 “Relinquish means releasing the ownership of elements or worksets so that other team members can edit them.”
 
-👉 When to use:
+**When to use:**
 
-Before closing project
-After synchronization
+- Before closing project
+- After synchronization
 
-🔹 Q1: What is BIM?
+### What is BIM?
 
-👉
 “BIM (Building Information Modeling) is a process of creating and managing digital representations of physical and functional characteristics of a building.”
 
-🔹 Q2: What is LOD?
+### What is LOD?
 
-👉
 “LOD means Level of Development. It defines the level of detail and information in a BIM model, such as LOD 100 to LOD 500.”
 
-🔹 Q3: What is BEP?
+### What is BEP?
 
-👉
 “BEP (BIM Execution Plan) is a document that defines BIM standards, workflows, responsibilities, naming conventions, and coordination procedures for a project.”
 
-🔹 Q4: What is clash detection?
+### What is clash detection?
 
-👉
 “Clash detection is the process of identifying conflicts between different disciplines like structure, architecture, and MEP using tools like Navisworks.”
 
-🔹 Q5: Difference between Central file and Local file?
+### Difference between Central file and Local file?
 
-👉
 “Central file is the main project file stored on the server, while local file is a copy used by individual users to work simultaneously.”
 
-🔹 Q6: What is workset?
+### What is workset?
 
-👉
 “Workset is a feature in Revit that allows multiple users to work on different parts of the model simultaneously.”
 
-🔹 Q7: What is family in Revit?
+### What is family in Revit?
 
-👉
 “Family is a group of elements with similar properties, like doors, windows, or furniture, which can be reused in the project.”
 
-🔹 Q8: What is shared coordinates?
+### What is shared coordinates?
 
-👉
-“Shared coordinates help align multiple models (architecture, structure, MEP) in the same real-world position.
+“Shared coordinates help align multiple models (architecture, structure, and MEP) in the same real-world position.”
 
-📊 TYPES OF PARAMETERS IN Autodesk Revit
+## Parameters in Autodesk Revit
 
-What is a Parameter?
+### What is a Parameter?
+
 A parameter is a piece of information or property that controls an element in Revit.
 
-Examples:
+**Examples:**
 
-Width = 300 mm
-Height = 600 mm
-Material = Concrete
-Mark = C1
+- Width = 300 mm
+- Height = 600 mm
+- Material = Concrete
+- Mark = C1
 
 Without parameters, Revit objects are just geometry.
 
-✅ 1️⃣ FAMILY PARAMETER
+### FAMILY PARAMETER
 
-🎯 Definition:
+**Definition**
 
 “Family parameters are parameters created inside a family and used only within that family.”
 
-📌 Key Points:
+**Key Points:**
 
-Created in Family Editor
-Controls geometry (width, height, etc.)
-Cannot be used in schedules (unless shared)
+- Created in Family Editor
+- Controls geometry (width, height, etc.)
+- Cannot be used in schedules (unless shared)
 
-🧪 Example:
+**Example:**
 
-Door width inside family
-Table height
+- Door width inside family
+- Table height
 
-✅ 2️⃣ SHARED PARAMETER (VERY IMPORTANT 🔥)
+### SHARED PARAMETER (VERY IMPORTANT 🔥)
 
-🎯 Definition:
+**Definition**
 
 “Shared parameters are parameters stored in an external file and can be used across multiple families and projects.”
 
-📌 Key Points:
+**Key Points:**
 
-Stored in .txt file
-Used for:
-Tags
-Schedules
-Export (IFC)
+- Stored in .txt file
+**Used for:**
+- Tags
+- Schedules
+- Export (IFC)
 
-🧪 Example:
+**Example:**
 
-Door Fire Rating
-Asset ID
+- Door Fire Rating
+- Asset ID
 
-✅ 3️⃣ PROJECT PARAMETER
+### PROJECT PARAMETER
 
-🎯 Definition:
+**Definition**
 
 “Project parameters are parameters added to a project and applied to specific categories like walls, doors, etc.”
 
-📌 Key Points:
+**Key Points:**
 
-Created inside project
-Used in schedules
-Not shared outside project
+- Created inside project
+- Used in schedules
+- Not shared outside project
 
-🧪 Example:
+**Example:**
 
-Wall finish
-Door comments
+- Wall finish
+- Door comments
 
-✅ 4️⃣ GLOBAL PARAMETER (ADVANCED 🔥)
+### GLOBAL PARAMETER (ADVANCED 🔥)
 
-🎯 Definition:
+**Definition**
 
 “Global parameters are used to control multiple elements in a project with a single value.”
 
-📌 Key Points:
+**Key Points:**
 
-Works like a master control
-Can drive dimensions
+- Works like a master control
+- Can drive dimensions
 
-🧪 Example:
+**Example:**
 
-Floor-to-floor height
-Standard door height across project
+- Floor-to-floor height
+- Standard door height across project
 
-✅ 5️⃣ SYSTEM PARAMETER
+### SYSTEM PARAMETER
 
-🎯 Definition:
+**Definition**
 
 “System parameters are built-in parameters in Revit that cannot be modified or deleted.”
 
-📌 Key Points:
+**Key Points:**
 
-Default parameters
-Always available
+- Default parameters
+- Always available
 
-🧪 Example:
+**Example:**
 
-Level
-Area
-Volume
+- Level
+- Area
+- Volume
 
-🎯 BEST INTERVIEW SUMMARY (USE THIS 🔥)
+### 🎯 BEST INTERVIEW SUMMARY (USE THIS 🔥)
 
-👉
 “Family parameters are used within a family, shared parameters are used across projects and for tagging, project parameters are used within a project for categories, global parameters control multiple elements, and system parameters are built-in default parameters.”
 
-❗ COMMON CONFUSION (VERY IMPORTANT)
+### ❗ COMMON CONFUSION (VERY IMPORTANT)
 
-Parameter Type \| Can Schedule \| Can Tag \| Reusable
-Family \| ❌ \| ❌ \| ❌
-Shared \| ✅ \| ✅ \| ✅
-Project \| ✅ \| ❌ \| ❌
-Global \| ❌ \| ❌ \| ❌
-System \| ✅ \| ✅ \| Default
+| Parameter Type | Can Schedule | Can Tag | Reusable |
+| --- | --- | --- | --- |
+| Family | ❌ | ❌ | ❌ |
+| Shared | ✅ | ✅ | ✅ |
+| Project | ✅ | ❌ | ❌ |
+| Global | ❌ | ❌ | ❌ |
+| System | ✅ | ✅ | Default |
 
-Family Parameter: Type vs Instance
+### Family Parameter: Type vs Instance
 
-Type Parameter
+### Type Parameter
 
 Changes all elements of the same type.
 
-Example:
+**Example:**
 You have 10 columns of type 300×600.
 
 If you change Width from 300 → 350 mm, all 10 columns update.
 
-Instance Parameter
+### Instance Parameter
 
 Changes only the selected element.
 
-Example:
+**Example:**
 You have 10 columns.
 
 Change the Height of one column from 3 m → 4 m.
 
 Only that one column changes.
 
-Interview question:
+**Interview Question:**
 
 When do you use a Shared Parameter instead of a Family Parameter?
 
-Answer:
+**Answer:**
 
 I use a Family Parameter to control the geometry or behavior of a single family. I use a Shared Parameter when the information must appear in Schedules, Tags, or be reused across multiple families and projects, such as Fire Rating, Asset ID, or Manufacturer.
 
 Fire Rating means how long a building element can resist fire while maintaining its required performance. It is usually measured in minutes or hours.
 
-Examples:
+**Examples:**
 
-30 minutes
-60 minutes (1 hour)
-90 minutes
-120 minutes (2 hours)
+- 30 minutes
+- 60 minutes (1 hour)
+- 90 minutes
+- 120 minutes (2 hours)
 
-Example in Revit
+### Example in Revit
 
 Suppose you have a fire-rated door.
 
-Its properties may include:
+- Its properties may include:
 
-Door Type: Single Flush
-Width: 900 mm
-Height: 2100 mm
-Fire Rating: 120 min
+- Door Type: Single Flush
+- Width: 900 mm
+- Height: 2100 mm
+- Fire Rating: 120 min
 
-Interview Question
+### Interview Question
 
 Q: Why is Fire Rating usually created as a Shared Parameter?
 
-Answer: Because it needs to appear in both Schedules and Tags, and it may be required across multiple families and projects. A Family Parameter alone cannot do this.
+**Answer: Because it needs to appear in both Schedules and Tags, and it may be required across multiple families and projects. A Family Parameter alone cannot do this.**
 
-🏗️ FAMILY EXAMPLES FOR STRUCTURAL MODELING
+## Structural Families
 
-✅ Structural Families (Loadable + System)
+### ✅ Structural Families (Loadable + System)
 
-🔹 1. Structural Columns
+- 🔹 1. Structural Columns
 
-RCC Column
-Steel Column
+- RCC Column
+- Steel Column
 
-👉 Category: Structural Column
-👉 Parameters:
+**Category:** Structural Column
 
-Size (300x600, etc.)
-Material
+**Parameters:**
 
-🔹 2. Structural Framing (Beams)
+- Size (300x600, etc.)
+- Material
 
-RCC Beam
-Steel Beam (I-section)
+- 🔹 2. Structural Framing (Beams)
 
-👉 Category: Structural Framing
-👉 Parameters:
+- RCC Beam
+- Steel Beam (I-section)
 
-Depth
-Width
+**Category:** Structural Framing
 
-🔹 3. Foundations
+**Parameters:**
 
-Isolated Footing
-Pile Foundation
+- Depth
+- Width
 
-👉 Category: Structural Foundation
+- 🔹 3. Foundations
 
-🔹 4. Structural Connections (Advanced 🔥)
+- Isolated Footing
+- Pile Foundation
 
-Base plate
-Beam-column connection
+**Category:** Structural Foundation
 
-🔹 5. Rebar (Detailing Level)
+- 🔹 4. Structural Connections (Advanced 🔥)
 
-Reinforcement bars
+- Base plate
+- Beam-column connection
 
-🎯 Interview Line (Structural)
+- 🔹 5. Rebar (Detailing Level)
+
+- Reinforcement bars
+
+**Interview Line (Structural)**
 
 “In structural modeling, families include columns, beams, foundations, and reinforcement elements, which are used to represent load-bearing components.”
 
-🏢 FAMILY EXAMPLES FOR ARCHITECTURAL MODELING
+## Architectural Families
 
-✅ Architectural Families
+### ✅ Architectural Families
 
-🔹 1. Doors (Loadable Family)
+- 🔹 1. Doors (Loadable Family)
 
-Single door
-Double door
+- Single door
+- Double door
 
-👉 Parameters:
+Parameters:
 
-Width
-Height
-Material
+- Width
+- Height
+- Material
 
-🔹 2. Windows
+- 🔹 2. Windows
 
-Sliding window
-Fixed window
+- Sliding window
+- Fixed window
 
-🔹 3. Furniture
+- 🔹 3. Furniture
 
-Chair
-Table
-Bed
+- Chair
+- Table
+- Bed
 
-🔹 4. Casework
+- 🔹 4. Casework
 
-Kitchen cabinets
-Wardrobes
+- Kitchen cabinets
+- Wardrobes
 
-🔹 5. Curtain Wall Panels
+- 🔹 5. Curtain Wall Panels
 
-Glass panels
-Mullions
+- Glass panels
+- Mullions
 
-🔹 6. Walls, Floors (System Families)
+- 🔹 6. Walls, Floors (System Families)
 
-Basic wall
-Floor slab
+- Basic wall
+- Floor slab
 
-🎯 Interview Line (Architectural)
+**Interview Line (Architectural)**
 
 “In architectural modeling, families include doors, windows, furniture, curtain walls, and finishes, which define the building layout and aesthetics.”
 
-🔥 KEY DIFFERENCE (VERY IMPORTANT)
+### 🔥 KEY DIFFERENCE (VERY IMPORTANT)
 
-Architectural \| Structural
-Focus on space & design \| Focus on load & strength
-Doors, windows, furniture \| Columns, beams, footing
-Finishes & aesthetics \| Structural stability
+| Architectural | Structural |
+| --- | --- |
+| Focus on space & design | Focus on load & strength |
+| Doors, windows, furniture | Columns, beams, footing |
+| Finishes & aesthetics | Structural stability |
 
-🎤 PERFECT COMBINED ANSWER (USE THIS 🔥)
+### 🎤 PERFECT COMBINED ANSWER (USE THIS 🔥)
 
 “In architectural modeling, families include doors, windows, furniture, curtain walls, and walls, which define layout and aesthetics. In structural modeling, families include columns, beams, slabs, and foundations, which represent load-bearing elements of the building.”
 
-📐 WHAT IS A DRAFTING VIEW IN Autodesk Revit?
+## Drafting Views in Revit
 
-✅ Perfect Interview Answer
+**Perfect Interview Answer**
 
 “A Drafting View in Autodesk Revit is a 2D view used to create detail drawings that are not directly linked to the 3D model. It is mainly used for annotations, standard details, and construction details.”
 
-🧱 KEY FEATURES (VERY IMPORTANT 🔥)
+### 🧱 KEY FEATURES (VERY IMPORTANT 🔥)
 
-✔ 100% 2D view
-✔ Not connected to model geometry
-✔ Used for detailing & documentation
-✔ Can be reused across multiple sheets
+- ✔ 100% 2D view
+- ✔ Not connected to model geometry
+- ✔ Used for detailing & documentation
+- ✔ Can be reused across multiple sheets
 
-🧪 WHERE WE USE DRAFTING VIEW?
+### 🧪 WHERE WE USE DRAFTING VIEW?
 
-🔹 1. Construction Details
+- 🔹 1. Construction Details
 
-Wall section detail
-Floor junction detail
+- Wall section detail
+- Floor junction detail
 
-🔹 2. Standard Details
+- 🔹 2. Standard Details
 
-Door fixing detail
-Window sill detail
+- Door fixing detail
+- Window sill detail
 
-🔹 3. Typical Notes & Legends
+- 🔹 3. Typical Notes & Legends
 
-General notes
-Symbols
+- General notes
+- Symbols
 
-⚙️ HOW TO CREATE (PRACTICAL STEP)
+### ⚙️ HOW TO CREATE (PRACTICAL STEP)
 
 1. Go to: View Tab
 2. Click: Drafting View
 3. Set scale (1:10, 1:20, etc.)
 4. Add:
-Detail lines
-Text
-Components
+- Detail lines
+- Text
+- Components
 
-🎯 DIFFERENCE (IMPORTANT INTERVIEW POINT 🔥)
+### 🎯 DIFFERENCE (IMPORTANT INTERVIEW POINT 🔥)
 
-Drafting View vs Model View
+### Drafting View vs Model View
 
-Drafting View \| Model View
-2D only \| 2D + 3D
-Not linked to model \| Linked to model
-Used for detailing \| Used for design
+| Drafting View | Model View |
+| --- | --- |
+| 2D only | 2D + 3D |
+| Not linked to model | Linked to model |
+| Used for detailing | Used for design |

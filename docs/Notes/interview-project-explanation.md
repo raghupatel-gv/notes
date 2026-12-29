@@ -1,63 +1,44 @@
 # Project Explanation
 
-🏢 1️⃣ RESIDENTIAL BUILDING PROJECT (Interview Answer)
+## Residential Building Project
 
-✅ Sample Answer (Simple + Professional)
+### Sample Interview Answer
 
-“In my previous experience, I worked on a residential building project which included multi-storey apartment development.
+> In my previous experience, I worked on a residential building project that included a multi-storey apartment development.
+>
+> My role as a BIM Technician involved creating and managing the 3D model in Autodesk Revit. I developed architectural and structural models based on 2D drawings and design inputs.
+>
+> My responsibilities included creating walls, floors, doors, windows, and families; modeling structural elements such as beams, columns, and slabs; and maintaining levels, grids, and coordinates.
+>
+> I generated GA and detailed drawings from the model, prepared schedules for doors, windows, and material quantities, and ensured the model followed the LOD requirements for the project stage. I also updated the model based on engineer and client comments.
+>
+> In addition, I coordinated with other disciplines and used Navisworks for basic clash checking. Finally, I exported drawings and sheets for submission while maintaining accuracy and BIM standards.
 
-My role as a BIM Technician involved creating and managing the 3D model using Autodesk Revit. I developed architectural and structural models based on 2D drawings and design inputs.
+### Key Points to Mention
 
-I was responsible for:
+- Project type: apartment, villa, or residential tower
+- LOD requirements, such as LOD 200 or LOD 300
+- Creating or using door and window families
+- Extracting drawings and schedules
+- Model coordination and clash checking
 
-Creating walls, floors, doors, windows, and families
-Modeling structural elements like beams, columns, and slabs
-Maintaining proper levels, grids, and coordinates
+## Commercial Building Project
 
-I also:
+### Sample Interview Answer
 
-Generated GA drawings and detailed drawings from the model
-Prepared schedules such as door, window, and material quantities
-Ensured the model followed LOD requirements as per project stage
-Updated the model based on engineer and client comments
+> I also worked on a commercial building project that included office spaces and service areas.
+>
+> My responsibilities focused more on detailed BIM modeling and coordination. Using Autodesk Revit, I created architectural layouts such as walls, curtain walls, and ceilings, as well as structural components such as columns, beams, and slabs. I also supported basic MEP coordination modeling when required.
+>
+> I developed the model according to the BIM Execution Plan, maintained model standards, naming conventions, and worksets, and checked model accuracy and coordination.
+>
+> I generated shop drawings and GA drawings, extracted schedules and quantities, participated in Navisworks clash detection, and updated the model based on RFIs and engineer feedback.
+>
+> Compared with residential projects, this project required a higher level of detail and coordination.
 
-Additionally, I coordinated with other disciplines and used Navisworks for basic clash checking.
+### Key Responsibilities
 
-Finally, I exported drawings and sheets for submission while maintaining accuracy and BIM standards.”
-
-💡 Key Points to Mention (VERY IMPORTANT)
-
-✔ Apartment / Villa / Residential Tower
-✔ LOD (200 / 300)
-✔ Families creation (doors, windows)
-✔ Drawings extraction
-✔ Coordination
-
-🏢 2️⃣ COMMERCIAL BUILDING PROJECT (Interview Answer)
-
-✅ Sample Answer (Stronger Answer for MNC Interviews)
-
-“I also worked on a commercial building project, which included office spaces and service areas.
-
-In this project, my responsibility was more focused on detailed BIM modeling and coordination.
-
-Using Autodesk Revit, I created:
-
-Architectural layouts (walls, curtain walls, ceilings)
-Structural components (columns, beams, slabs)
-Basic MEP coordination models (if required)
-
-Key responsibilities included:
-
-Developing the model as per BIM Execution Plan (BEP)
-Maintaining model standards, naming conventions, and worksets
-Ensuring model accuracy and clash-free design
-
-I also:
-
-Generated shop drawings and GA drawings from the model
-Extracted schedules and quantities for project use
-Participated in coordination using Navisworks for clash detection
-Updated the model based on RFIs and engineer feedback
-
-The project required a higher level of detailing and coordination compared to residential projects.”
+- Follow the BIM Execution Plan, naming conventions, and workset standards
+- Produce GA drawings, shop drawings, schedules, and quantities
+- Coordinate models and address clashes
+- Update the model based on RFIs and design feedback

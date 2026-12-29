@@ -1,45 +1,39 @@
 # Roles and Responsibilities
 
-1️⃣ BIM Technician Role (What Egis expects)
+## BIM Technician
 
-Main Responsibilities
+### Main Responsibilities
 
-• Create 3D BIM models (Structural / Architectural / MEP)
-• Prepare Revit models and drawings
-• Generate shop drawings & GA drawings
-• Maintain model accuracy and LOD
-• Follow BIM Execution Plan (BEP)
-• Work with engineers and update models based on comments
-• Export drawings, schedules, quantities
+- Create 3D BIM models for structural, architectural, or MEP disciplines
+- Prepare Revit models and drawings
+- Generate shop drawings and GA drawings
+- Maintain model accuracy and required LOD
+- Follow the BIM Execution Plan (BEP)
+- Work with engineers and update models based on comments
+- Export drawings, schedules, and quantities
 
-Tools usually required
+### Common Tools
 
-Autodesk Revit
+- Autodesk Revit
+- Navisworks
+- AutoCAD
+- Autodesk BIM 360
 
-Navisworks
+## BIM Coordinator
 
-AutoCAD
+### Main Responsibilities
 
-Autodesk BIM 360
+- Coordinate architectural, structural, and MEP models
+- Perform clash detection
+- Manage model federation
+- Conduct coordination meetings
+- Ensure compliance with BIM standards
+- Manage the Common Data Environment (CDE)
+- Track issues and RFIs
 
-2️⃣ BIM Coordinator Role (What Egis expects)
+### Common Tools and Standards
 
-Main Responsibilities
-
-• Coordinate Architectural, Structural and MEP models
-• Perform Clash Detection
-• Manage model federation
-• Conduct coordination meetings
-• Ensure BIM standards compliance
-• Manage Common Data Environment (CDE)
-• Track issues and RFIs
-
-Coordinator role requires knowledge of:
-
-Navisworks Manage
-
-Autodesk Revit
-
-Autodesk BIM 360
-
-ISO 19650
+- Navisworks Manage
+- Autodesk Revit
+- Autodesk BIM 360
+- ISO 19650

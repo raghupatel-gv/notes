@@ -1,25 +1,27 @@
 # Self Introduction
 
-Good morning sir/madam.
+## Standard Introduction
 
-My name is Raghu Patel. I completed my Civil Engineering degree and I am working in the BIM field. I have experience in developing Structural BIM models using Autodesk Revit and preparing drawings such as GA drawings, reinforcement drawings, and shop drawings.
+> Good morning, sir/madam. My name is Raghu Patel. I completed my degree in Civil Engineering and work in the BIM field. I have experience developing structural BIM models using Autodesk Revit and preparing GA drawings, reinforcement drawings, and shop drawings.
+>
+> I also have experience using Navisworks for clash detection and model review. I am familiar with BIM standards, LOD requirements, and multidisciplinary coordination.
+>
+> I am looking for an opportunity to grow as a BIM professional and contribute my technical skills to projects at a reputed organization like Egis.
 
-I also have experience in coordination using Navisworks for clash detection and model review. I am familiar with BIM standards, LOD requirements, and working with multidisciplinary models.
+## One-Minute Introduction
 
-Currently, I am looking for an opportunity to grow as a BIM professional and contribute my technical skills to projects in a reputed organization like Egis.
+> Hi, my name is Raghu Patel. I am a BIM professional with experience working on residential and commercial building projects.
+>
+> I have hands-on experience using Autodesk Revit to create architectural and structural models, including preparing GA drawings, shop drawings, and schedules.
+>
+> I am familiar with BIM workflows, including working according to a BIM Execution Plan, maintaining LOD standards, and coordinating models across disciplines.
+>
+> I have also used Navisworks for clash detection and AutoCAD for drafting support. I am passionate about BIM and continuously improving my skills to work on complex projects. I am looking for an opportunity to contribute and grow as a BIM Technician or Coordinator.
 
-OR
+## Skills to Highlight
 
-🎤 1️⃣ 1-MINUTE PERFECT INTRODUCTION (VERY IMPORTANT 🔥)
-
-✅ Use this directly (edit experience if needed)
-
-“Hi, my name is Raghu Patel. I am a BIM professional with experience in working on residential and commercial building projects.
-
-I have hands-on experience in Autodesk Revit for creating architectural and structural models, including preparation of GA drawings, shop drawings, and schedules.
-
-I am familiar with BIM workflows such as working as per BIM Execution Plan, maintaining LOD standards, and coordinating models with different disciplines.
-
-I have also used Navisworks for clash detection and AutoCAD for drafting support.
-
-I am passionate about BIM and continuously improving my skills to work on complex projects. I am looking for an opportunity where I can contribute and grow as a BIM Technician/Coordinator.”
+- **Modeling:** Autodesk Revit; architectural and structural models
+- **Documentation:** GA drawings, reinforcement drawings, shop drawings, and schedules
+- **Coordination:** Navisworks clash detection and multidisciplinary model review
+- **Standards:** BIM workflows, LOD requirements, and BIM Execution Plans
+- **Drafting:** AutoCAD

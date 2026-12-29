@@ -1,92 +1,78 @@
-# Project Setup
+# Project Setup in Autodesk Revit
 
-🏗️ HOW TO START A PROJECT IN AUTODESK REVIT (INTERVIEW ANSWER)
+## Sample Interview Answer
 
-✅ Professional Answer (Use This in Interview)
+> To start a project in Autodesk Revit, I follow a structured workflow to ensure proper setup and coordination.
+>
+> First, I create a new project using the appropriate template, such as an architectural or structural template, based on project requirements. Next, I set project units according to the required standard.
+>
+> I then define levels and grids to establish the building layout and structural references. If required, I set project coordinates using the Project Base Point and Survey Point.
+>
+> For a workshared project, I configure worksets and apply naming conventions from the BIM Execution Plan. I link CAD drawings or reference models, then begin modeling elements such as walls, floors, columns, and beams.
+>
+> Finally, I set up views and sheets and check that the project follows BIM standards.
 
-“To start a project in Autodesk Revit, I follow a structured workflow to ensure proper setup and coordination.
+## Step-by-Step Workflow
 
-First, I create a new project using the appropriate template, such as architectural or structural template, based on project requirements.
+### 1. Create a New Project
 
-Next, I set up project units according to standards (metric or imperial).
+In Revit, select **New Project** and choose the appropriate template:
 
-Then, I define levels and grids to establish the building layout and structural reference.
+- Architectural
+- Structural
+- MEP
 
-After that, I set the project coordinates by positioning the Project Base Point and Survey Point if required.
+### 2. Set Project Units
 
-I also configure worksets if the project is workshared, and set up naming conventions as per BIM Execution Plan.
+Go to **Manage → Project Units** and set units to the project requirements. For example:
 
-Then, I link CAD drawings or reference models if available and start developing the model by creating basic elements like walls, floors, columns, and beams.
+- Length: metres or millimetres
+- Area: square metres
 
-Finally, I set up views, sheets, and ensure the project follows BIM standards before proceeding further.”
+### 3. Create Levels
 
-🔧 STEP-BY-STEP (PRACTICAL METHOD)
+In an elevation view, add the project levels, for example:
 
-1️⃣ Open Autodesk Revit → New Project
+- Ground Floor
+- First Floor
+- Terrace
 
-Choose Template:
-Architectural Template
-Structural Template
-MEP Template
+### 4. Create Grids
 
-2️⃣ Set Project Units
+Use **Structure → Grid** to create and label grids, such as A, B, C and 1, 2, 3.
 
-👉 Manage → Project Units
+### 5. Set Coordinates
 
-Length: meters / mm
-Area: sqm
+Review the coordinate references:
 
-3️⃣ Create Levels
+- Project Base Point
+- Survey Point
+- Internal Origin
 
-👉 Elevation View → Add Levels
-Example:
+Correct coordinates support model linking and multidisciplinary coordination.
 
-Ground Floor
-First Floor
-Terrace
+### 6. Enable Worksharing
 
-4️⃣ Create Grids
+For a team project, use **Collaborate → Worksets** to enable worksharing and configure worksets.
 
-👉 Structure Tab → Grid
+### 7. Link Reference Files
 
-Label grids (A, B, C / 1, 2, 3)
+Use **Insert → Link CAD** or **Insert → Link Revit** to add project references.
 
-5️⃣ Set Coordinates (VERY IMPORTANT 🔥)
+### 8. Start Modeling
 
-Project Base Point
-Survey Point
-Internal Origin
+Create the required building elements, such as:
 
-👉 Used for:
+- Walls and floors
+- Columns and beams
+- Doors and windows
 
-Linking models
-Coordination
+### 9. Create Views
 
-6️⃣ Enable Worksharing (If Team Project)
+Set up the required plan, section, elevation, and 3D views.
 
-👉 Collaborate → Worksets
+### 10. Create Sheets and Documentation
 
-7️⃣ Link CAD / Revit Files
-
-👉 Insert → Link CAD / Link Revit
-
-8️⃣ Start Modeling
-
-Walls
-Floors
-Columns
-Beams
-Doors / Windows
-
-9️⃣ Create Views
-
-Plan
-Section
-Elevation
-3D
-
-🔟 Create Sheets & Documentation
-
-Add Title Block
-Place Views
-Create Schedules
+- Add a title block
+- Place views on sheets
+- Create schedules
