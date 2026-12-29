@@ -1,0 +1,1364 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="BIM, Revit, and interview preparation notes by Raghu Patel">
+      
+      
+        <meta name="author" content="Raghu Patel">
+      
+      
+      
+        <link rel="prev" href="../interview-technical-questions/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>7. Autodesk Revit Software - Notes by Raghu Patel</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#autodesk-revit-software" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Notes by Raghu Patel" class="md-header__button md-logo" aria-label="Notes by Raghu Patel" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Notes by Raghu Patel
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              7. Autodesk Revit Software
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Notes
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Notes by Raghu Patel" class="md-nav__button md-logo" aria-label="Notes by Raghu Patel" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Notes by Raghu Patel
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Notes
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_2" id="__nav_2_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Notes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interview-self-introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Self Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interview-project-explanation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Project Explanation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interview-modeling-inputs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Modeling Inputs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interview-project-setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Project Setup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interview-roles-responsibilities/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Roles and Responsibilities
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interview-technical-questions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Technical Interview Questions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Autodesk Revit Software
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Autodesk Revit Software
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-revit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What Is Revit?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Features
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#model-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#project-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Project Workflow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#families" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Families
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#views-and-sheets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Views and Sheets
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#worksharing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Worksharing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collaboration-and-coordination" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collaboration and Coordination
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#typical-revit-commands-and-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Typical Revit Commands and Areas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-revit-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Revit Challenges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interview-questions-and-answers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interview Questions and Answers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Interview Questions and Answers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-the-main-purpose-of-revit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the main purpose of Revit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-a-revit-family" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is a Revit family?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-the-difference-between-an-instance-parameter-and-a-type-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the difference between an instance parameter and a type parameter?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-worksharing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is worksharing?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-the-difference-between-a-local-file-and-a-central-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the difference between a local file and a central file?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-coordination-important-in-revit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why is coordination important in Revit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#what-is-revit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What Is Revit?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-features" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Features
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#model-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#project-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Project Workflow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#families" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Families
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#views-and-sheets" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Views and Sheets
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#worksharing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Worksharing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#collaboration-and-coordination" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Collaboration and Coordination
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#typical-revit-commands-and-areas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Typical Revit Commands and Areas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-revit-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Revit Challenges
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#interview-questions-and-answers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Interview Questions and Answers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Interview Questions and Answers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-the-main-purpose-of-revit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the main purpose of Revit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-a-revit-family" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is a Revit family?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-the-difference-between-an-instance-parameter-and-a-type-parameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the difference between an instance parameter and a type parameter?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-worksharing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is worksharing?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-is-the-difference-between-a-local-file-and-a-central-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is the difference between a local file and a central file?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-is-coordination-important-in-revit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Why is coordination important in Revit?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="autodesk-revit-software">Autodesk Revit Software<a class="headerlink" href="#autodesk-revit-software" title="Permanent link">&para;</a></h1>
+<h2 id="what-is-revit">What Is Revit?<a class="headerlink" href="#what-is-revit" title="Permanent link">&para;</a></h2>
+<p>Autodesk Revit is a Building Information Modeling (BIM) software used to design, document, analyze, and coordinate buildings. It uses one coordinated, intelligent model containing both 3D geometry and information such as type, material, dimensions, fire rating, and performance data.</p>
+<p>Revit is discipline-based and can be used for:</p>
+<ul>
+<li>Architectural modeling</li>
+<li>Structural modeling</li>
+<li>MEP design and coordination</li>
+<li>Construction documentation</li>
+<li>Visualization and analysis</li>
+<li>Quantity extraction and scheduling</li>
+</ul>
+<h2 id="key-features">Key Features<a class="headerlink" href="#key-features" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Parametric elements</td>
+<td>Automatically update related views and dimensions when a model changes</td>
+</tr>
+<tr>
+<td>Families</td>
+<td>Reusable component definitions such as doors, windows, beams, columns, and equipment</td>
+</tr>
+<tr>
+<td>Views</td>
+<td>Plans, elevations, sections, 3D views, details, schedules, and legends</td>
+</tr>
+<tr>
+<td>Sheets</td>
+<td>Organized drawing sets prepared for issue and print</td>
+</tr>
+<tr>
+<td>Schedules</td>
+<td>Data tables generated from model parameters</td>
+</tr>
+<tr>
+<td>Worksharing</td>
+<td>Allows multiple users to collaborate in a central model</td>
+</tr>
+<tr>
+<td>Families and templates</td>
+<td>Standardize project setup, elements, annotations, and documentation</td>
+</tr>
+<tr>
+<td>Links</td>
+<td>Coordinate external Revit, CAD, IFC, and point-cloud models</td>
+</tr>
+</tbody>
+</table>
+<h2 id="model-elements">Model Elements<a class="headerlink" href="#model-elements" title="Permanent link">&para;</a></h2>
+<p>Revit elements are divided into several categories:</p>
+<ul>
+<li><strong>System families:</strong> Walls, floors, roofs, ceilings, stairs, and rails</li>
+<li><strong>Loadable families:</strong> Doors, windows, furniture, columns, beams, and equipment</li>
+<li><strong>In-place families:</strong> Custom project-specific geometry</li>
+<li><strong>Annotation elements:</strong> Dimensions, tags, text, symbols, and detail items</li>
+</ul>
+<p>Elements have instance parameters and type parameters:</p>
+<ul>
+<li><strong>Instance parameters</strong> vary between individual elements.</li>
+<li><strong>Type parameters</strong> apply to every instance of a selected element type.</li>
+</ul>
+<h2 id="project-workflow">Project Workflow<a class="headerlink" href="#project-workflow" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Create a project using the required architectural, structural, or MEP template.</li>
+<li>Set project units, naming standards, and levels.</li>
+<li>Create grids and establish the required project coordinate system.</li>
+<li>Define worksets and enable worksharing when collaboration is required.</li>
+<li>Link reference drawings and models.</li>
+<li>Build the model using appropriate families and element categories.</li>
+<li>Apply parameters, views, filters, sheets, tags, and schedules.</li>
+<li>Coordinate with other disciplines and resolve clashes.</li>
+<li>Issue drawings and reports from the controlled model.</li>
+</ol>
+<h2 id="families">Families<a class="headerlink" href="#families" title="Permanent link">&para;</a></h2>
+<p>A family is a set of components that share common properties, a graphic representation, and a parameter set.</p>
+<table>
+<thead>
+<tr>
+<th>Family Type</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>System family</td>
+<td>Wall, floor, roof, ceiling, pipe, duct</td>
+</tr>
+<tr>
+<td>Loadable family</td>
+<td>Door, window, beam, column, light fixture</td>
+</tr>
+<tr>
+<td>In-place family</td>
+<td>A custom element created directly in a project</td>
+</tr>
+</tbody>
+</table>
+<p>A well-designed family should be:</p>
+<ul>
+<li>Simple and efficient</li>
+<li>Properly classified</li>
+<li>Defined with useful parameters</li>
+<li>Correctly constrained</li>
+<li>Tested in the required views</li>
+<li>Free of unnecessary imported CAD data</li>
+</ul>
+<h2 id="views-and-sheets">Views and Sheets<a class="headerlink" href="#views-and-sheets" title="Permanent link">&para;</a></h2>
+<p>Views are model windows used to create or review design information. Common views include:</p>
+<ul>
+<li>Floor plans</li>
+<li>Reflected ceiling plans</li>
+<li>Elevations</li>
+<li>Sections</li>
+<li>Details</li>
+<li>3D views</li>
+<li>Schedules</li>
+</ul>
+<p>Sheets organize views into drawing documents. A sheet normally contains:</p>
+<ul>
+<li>A title block</li>
+<li>Drawing views</li>
+<li>Revisions</li>
+<li>Sheet information</li>
+<li>Project information</li>
+</ul>
+<p>Changes made in a view update the coordinated model, while also displaying in every related view according to visibility and graphic settings.</p>
+<h2 id="worksharing">Worksharing<a class="headerlink" href="#worksharing" title="Permanent link">&para;</a></h2>
+<p>Worksharing allows team members to work in the same project. In a workshared project:</p>
+<ul>
+<li>The central model stores the shared project state.</li>
+<li>Users create local copies for normal working.</li>
+<li>Worksets divide elements into manageable parts.</li>
+<li>Synchronize with Central publishes local changes and receives updates.</li>
+<li>Relinquishing elements ends ownership of borrowed elements.</li>
+</ul>
+<h2 id="collaboration-and-coordination">Collaboration and Coordination<a class="headerlink" href="#collaboration-and-coordination" title="Permanent link">&para;</a></h2>
+<p>Revit supports coordination through:</p>
+<ul>
+<li>Linked models</li>
+<li>Shared coordinates</li>
+<li>Worksets</li>
+<li>BIM 360 or Autodesk Construction Cloud</li>
+<li>Clash detection with Navisworks or Coordination tools</li>
+<li>Issue and model review workflows</li>
+</ul>
+<p>The BIM Execution Plan should define naming, file structure, model division, coordinate conventions, delivery standards, and synchronization requirements.</p>
+<h2 id="typical-revit-commands-and-areas">Typical Revit Commands and Areas<a class="headerlink" href="#typical-revit-commands-and-areas" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Common Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Architecture tab</td>
+<td>Walls, doors, windows, roofs, stairs, and components</td>
+</tr>
+<tr>
+<td>Structure tab</td>
+<td>Grids, columns, beams, foundations, and framing</td>
+</tr>
+<tr>
+<td>Systems tab</td>
+<td>Pipes, ducts, cable trays, and MEP systems</td>
+</tr>
+<tr>
+<td>Insert tab</td>
+<td>Link or import CAD, Revit, and other model formats</td>
+</tr>
+<tr>
+<td>Annotate tab</td>
+<td>Dimensions, tags, text, and revision clouds</td>
+</tr>
+<tr>
+<td>View tab</td>
+<td>Templates, visibility controls, schedules, and graphics</td>
+</tr>
+<tr>
+<td>Manage tab</td>
+<td>Project settings, materials, parameters, links, and coordinates</td>
+</tr>
+<tr>
+<td>Modify tab</td>
+<td>Align, copy, move, rotate, trim, and edit elements</td>
+</tr>
+</tbody>
+</table>
+<h2 id="common-revit-challenges">Common Revit Challenges<a class="headerlink" href="#common-revit-challenges" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Over-modeling with too much detail</li>
+<li>Poor family optimization</li>
+<li>Incorrect coordinates</li>
+<li>Duplicate or conflicting elements</li>
+<li>Large file size</li>
+<li>Excessive or unnecessary worksets</li>
+<li>Importing unsupported CAD information</li>
+<li>Missing parameters or inconsistent naming</li>
+<li>Infrequent synchronization</li>
+</ul>
+<h2 id="interview-questions-and-answers">Interview Questions and Answers<a class="headerlink" href="#interview-questions-and-answers" title="Permanent link">&para;</a></h2>
+<h3 id="what-is-the-main-purpose-of-revit">What is the main purpose of Revit?<a class="headerlink" href="#what-is-the-main-purpose-of-revit" title="Permanent link">&para;</a></h3>
+<p>Revit is used to create a coordinated 3D BIM model and generate drawings, schedules, quantities, and project information from that model.</p>
+<h3 id="what-is-a-revit-family">What is a Revit family?<a class="headerlink" href="#what-is-a-revit-family" title="Permanent link">&para;</a></h3>
+<p>A Revit family is a reusable set of elements with shared geometry and parameters. It can contain loadable components, system elements, or project-specific in-place elements.</p>
+<h3 id="what-is-the-difference-between-an-instance-parameter-and-a-type-parameter">What is the difference between an instance parameter and a type parameter?<a class="headerlink" href="#what-is-the-difference-between-an-instance-parameter-and-a-type-parameter" title="Permanent link">&para;</a></h3>
+<p>An instance parameter controls properties of individual elements. A type parameter controls a property shared by all instances of the selected type.</p>
+<h3 id="what-is-worksharing">What is worksharing?<a class="headerlink" href="#what-is-worksharing" title="Permanent link">&para;</a></h3>
+<p>Worksharing is Revit's method for allowing multiple users to collaborate on one project. Each user works in a local file and synchronizes changes with the central model.</p>
+<h3 id="what-is-the-difference-between-a-local-file-and-a-central-file">What is the difference between a local file and a central file?<a class="headerlink" href="#what-is-the-difference-between-a-local-file-and-a-central-file" title="Permanent link">&para;</a></h3>
+<p>The central file is the shared master model stored in a supported network or cloud location. A local file is the user's working copy used for daily editing.</p>
+<h3 id="why-is-coordination-important-in-revit">Why is coordination important in Revit?<a class="headerlink" href="#why-is-coordination-important-in-revit" title="Permanent link">&para;</a></h3>
+<p>Coordination ensures that architectural, structural, and MEP models align correctly and that clashes or design conflicts are identified before construction.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+  <script>var tabs=__md_get("__tabs");if(Array.isArray(tabs))e:for(var set of document.querySelectorAll(".tabbed-set")){var labels=set.querySelector(".tabbed-labels");for(var tab of tabs)for(var label of labels.getElementsByTagName("label"))if(label.innerText.trim()===tab){var input=document.getElementById(label.htmlFor);input.checked=!0;continue e}}</script>
+
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.top", "search.highlight", "search.share", "content.code.copy", "content.tabs.link", "navigation.indexes"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
