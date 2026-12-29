@@ -45,9 +45,6 @@
 
 <div class="grid cards" markdown>
 
-- :material-git: **[Git Commands](Notes/gitCommands.md)**  
-  Quick reference for daily Git usage.
-
 - :material-clipboard-text: **[Manual Testing](Notes/manualTesting.md)**  
   Complete guide with real-world examples.
 
@@ -97,7 +94,6 @@ Made with ❤️ by <strong>Raghu Patel</strong>
 
 ## 📚 All Notes
 
-[Git Commands](Notes/gitCommands.md){ .md-tag }
 [Manual Testing](Notes/manualTesting.md){ .md-tag }
 [Jenkins Demo Pipeline](Notes/jenkins.md){ .md-tag }
 
@@ -108,12 +104,6 @@ Made with ❤️ by <strong>Raghu Patel</strong>
 [SQL](Notes/sql.md){ .md-tag }
 [Java](Notes/java.md){ .md-tag } -->
 
-
-<!-- === "Git Commands"
-    Quick reference for daily Git usage.
-
-=== "Manual Testing"
-    Complete guide with examples.
 
 === "Java"
     Core Java concepts and practice. -->

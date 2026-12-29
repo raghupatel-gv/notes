@@ -2,14 +2,6 @@
 
 ## Topics
 
-### Git
-
-[Open Git Commands](gitCommands.md)
-
-### Test
-
-[Open Test Notes](test.md)
-
 ### BIM Interview Sheets
 
 - [Self Introduction](interview-self-introduction.md)

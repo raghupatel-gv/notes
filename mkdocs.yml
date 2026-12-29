@@ -74,14 +74,12 @@ nav:
   # - About: about.md
   - Notes:
       - Overview: Notes/index.md
-      - 1. Git Commands: Notes/gitCommands.md
-      - Test Notes: Notes/test.md
-      - 2. Self Introduction: Notes/interview-self-introduction.md
-      - 3. Project Explanation: Notes/interview-project-explanation.md
-      - 4. Modeling Inputs: Notes/interview-modeling-inputs.md
-      - 5. Project Setup: Notes/interview-project-setup.md
-      - 6. Roles and Responsibilities: Notes/interview-roles-responsibilities.md
-      - 7. Technical Interview Questions: Notes/interview-technical-questions.md
+      - 1. Self Introduction: Notes/interview-self-introduction.md
+      - 2. Project Explanation: Notes/interview-project-explanation.md
+      - 3. Modeling Inputs: Notes/interview-modeling-inputs.md
+      - 4. Project Setup: Notes/interview-project-setup.md
+      - 5. Roles and Responsibilities: Notes/interview-roles-responsibilities.md
+      - 6. Technical Interview Questions: Notes/interview-technical-questions.md
 
 # extra:
 #   social:
