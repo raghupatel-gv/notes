@@ -1,61 +1,20 @@
 # Notes
 
-Welcome! Here you’ll find my learning notes related to **Testing, DevOps, and Development tools.**
+## Topics
 
----
+### Git
 
-## 📘 Topics
+[Open Git Commands](gitCommands.md)
 
-### 🔧 Git
-Basic and advanced Git commands.
+### Test
 
-➡️ [Open Git Notes](gitCommands.md)
+[Open Test Notes](test.md)
 
----
+### BIM Interview Sheets
 
-### 🧪 Manual Testing
-Concepts, techniques, and real testing examples.
-
-➡️ [Open Manual Testing](manualTesting.md)
-
----
-
-### ⚙️ Jenkins Pipeline
-CI/CD pipeline setup and demo examples.
-
-➡️ [Open Jenkins Notes](jenkins.md)
-
----
-
-### 🧩 Solved Problems
-Collection of solved testing and coding problems.
-
-➡️ [View Solved Problems](solvedProblems/index.md)
-
----
-
-### 🎭 Playwright
-Automation testing with Playwright.
-
-➡️ [Open Playwright Notes](playwright.md)
-
----
-
-### 🌐 RestAssured
-API testing using RestAssured.
-
-➡️ [Open RestAssured Notes](restassured.md)
-
----
-
-### 🗄️ SQL (WIP)
-Database queries and examples.
-
-➡️ [Open SQL Notes](sql.md)
-
----
-
-### ☕ Java (WIP)
-Java basics and automation-related concepts.
-
-➡️ [Open Java Notes](java.md)
+- [Self Introduction](interview-self-introduction.md)
+- [Project Explanation](interview-project-explanation.md)
+- [Modeling Inputs](interview-modeling-inputs.md)
+- [Project Setup](interview-project-setup.md)
+- [Roles and Responsibilities](interview-roles-responsibilities.md)
+- [Technical Interview Questions](interview-technical-questions.md)
