@@ -28,6 +28,9 @@
 - :material-help-circle-outline: **[6. Technical Interview Questions](Notes/interview-technical-questions.md)**
   BIM, LOD, Revit coordinates, central files, worksets, parameters, and families.
 
+- :material-office-building-outline: **[7. Autodesk Revit Software](Notes/revit-software.md)**
+  Revit features, elements, families, views, sheets, worksharing, and collaboration.
+
 </div>
 
 ## Notes Overview
