@@ -76,16 +76,16 @@ nav:
       - Overview: Notes/index.md
       - 1. Git Commands: Notes/gitCommands.md
 
-extra:
-  social:
-    - icon: fontawesome/brands/github
-      link: https://github.com/kn-sachin/
-    - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/in/sachin-kn/
-    - icon: fontawesome/brands/instagram
-      link: https://www.instagram.com/sachinkn.official/
+# extra:
+#   social:
+#     - icon: fontawesome/brands/github
+#       link: https://github.com/kn-sachin/
+#     - icon: fontawesome/brands/linkedin
+#       link: https://www.linkedin.com/in/sachin-kn/
+#     - icon: fontawesome/brands/instagram
+#       link: https://www.instagram.com/sachinkn.official/
   
-  generator: false
+  # generator: false
 
-copyright: |
-  &copy; 2026 <a href="https://sachinkn.in"  target="_blank" rel="noopener">Raghu Patel</a>
+# copyright: |
+#   &copy; 2026 <a href="https://sachinkn.in"  target="_blank" rel="noopener">Raghu Patel</a>
