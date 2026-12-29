@@ -1,0 +1,91 @@
+site_name: Notes by Raghu Patel
+site_description: Notes on QA Automation, Git and Manual Testing by Raghu Patel
+site_author: Raghu Patel
+
+# repo_name: kn-sachin
+# repo_url: https://github.com/kn-sachin/
+
+plugins:
+  - search
+
+theme:
+  name: material
+  # logo: assets/images/sachi.png
+  # favicon: assets/images/favicon.ico
+  custom_dir: overrides
+
+  features:
+    - navigation.tabs
+    # - navigation.sections
+    # - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.tabs.link
+    - navigation.indexes
+    # - navigation.footer
+
+  # Available theme colors:
+    # indigo, red, pink, purple, deep purple, blue, light blue, cyan, teal, green, light green,
+    # yellow, amber, orange, deep orange, brown, grey, blue grey, black, white, lime
+
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+nav:
+  - Home: index.md
+  - About: about.md
+  - Notes:
+      - Overview: Notes/index.md
+      - 1. Git Commands: Notes/gitCommands.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/kn-sachin/
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/sachin-kn/
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/sachinkn.official/
+  
+  generator: false
+
+copyright: |
+  &copy; 2026 <a href="https://sachinkn.in"  target="_blank" rel="noopener">Raghu Patel</a>
