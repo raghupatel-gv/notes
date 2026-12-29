@@ -1,109 +1,35 @@
-# 👋 Welcome to [_Notes By Raghu Patel_](https://notes.sachinkn.in)
+# 👋 Welcome to Notes by Raghu Patel
 
-!!! abstract "Automation • Testing • DevOps • Programming"
+!!! abstract "BIM • Revit • Interview Preparation"
 
-    A curated collection of my learning notes on Automation, Testing, DevOps, and Programming.
-    Simple, practical, and interview-focused.
+    A collection of practical BIM interview notes covering introductions,
+    project experience, Revit setup, modeling inputs, responsibilities,
+    and technical interview questions.
 
-## 🚀 Start Here
-
-<div class="grid cards" markdown>
-
-- :material-book-open-page-variant: **[Manual Testing](Notes/manualTesting.md)**  
-  New to Automation? Start with manual testing fundamentals.
-
-- :material-robot: **[Playwright](Notes/playwright.md)**  
-  Learning Automation? Begin with Playwright basics.
-
-- :material-source-branch: **[Jenkins Demo Pipeline](Notes/jenkins.md)**  
-  Understand CI/CD fundamentals with a demo pipeline.
-
-</div>
-
-
----
-
-## 🚀 Featured
+## BIM Interview Notes
 
 <div class="grid cards" markdown>
 
-- :material-code-tags: **[Solved Problems](Notes/solvedProblems/index.md)**  
-  Practice coding and logic-building problems.
+- :material-account-voice: **[1. Self Introduction](Notes/interview-self-introduction.md)**
+  Professional self-introduction and one-minute interview answers.
 
-- :material-test-tube: **[Playwright](Notes/playwright.md)**  
-  End-to-end automation testing guide.
+- :material-office-building: **[2. Project Explanation](Notes/interview-project-explanation.md)**
+  Residential and commercial project experience explanations.
 
-- :material-api: **[RestAssured](Notes/restassured.md)**  
-  API automation with examples.
+- :material-file-document-outline: **[3. Modeling Inputs](Notes/interview-modeling-inputs.md)**
+  Drawings, BIM Execution Plan, coordinates, references, LOD, and standards.
 
-</div>
+- :material-cog: **[4. Project Setup](Notes/interview-project-setup.md)**
+  Revit project setup, levels, grids, coordinates, worksharing, and sheets.
 
+- :material-account-tie: **[5. Roles and Responsibilities](Notes/interview-roles-responsibilities.md)**
+  BIM Technician and BIM Coordinator responsibilities and tools.
 
----
-
-## 📚 All Notes
-
-<div class="grid cards" markdown>
-
-- :material-clipboard-text: **[Manual Testing](Notes/manualTesting.md)**  
-  Complete guide with real-world examples.
-
-- :material-cog-refresh: **[Jenkins Demo Pipeline](Notes/jenkins.md)**  
-  Step-by-step CI/CD setup.
+- :material-help-circle-outline: **[6. Technical Interview Questions](Notes/interview-technical-questions.md)**
+  BIM, LOD, Revit coordinates, central files, worksets, parameters, and families.
 
 </div>
 
+## Notes Overview
 
----
-
-## 🧪 Work In Progress
-
-<div class="grid cards" markdown>
-
-- :material-database: **[SQL](Notes/sql.md)**  
-  Database concepts and query practice.
-
-- :material-language-java: **[Java](Notes/java.md)**  
-  Core Java concepts and hands-on examples.
-
-</div>
-
----
-
-<center>
-
-Made with ❤️ by <strong>Raghu Patel</strong>
-
-</center>
-
-<!-- ## 🚀 Start Here
-
-[New to Automation?](Notes/manual_testing.md){ .md-button .md-button--primary }
-[Learning Automation?](Notes/playwright.md){ .md-button }
-[CI/CD Basics](Notes/jenkins.md){ .md-button }
-
----
-
-## 🚀 Featured
-
-[Solved Problems](Notes/solvedProblems/index.md){ .md-tag }
-[Playwright](Notes/playwright.md){ .md-tag }
-[RestAssured](Notes/restassured.md){ .md-tag }
-
----
-
-## 📚 All Notes
-
-[Manual Testing](Notes/manualTesting.md){ .md-tag }
-[Jenkins Demo Pipeline](Notes/jenkins.md){ .md-tag }
-
----
-
-## 🧪 Work In Progress
-
-[SQL](Notes/sql.md){ .md-tag }
-[Java](Notes/java.md){ .md-tag } -->
-
-
-=== "Java"
-    Core Java concepts and practice. -->
+- [Open the complete Notes index](Notes/index.md)
