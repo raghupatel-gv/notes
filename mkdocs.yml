@@ -75,6 +75,7 @@ nav:
   - Notes:
       - Overview: Notes/index.md
       - 1. Git Commands: Notes/gitCommands.md
+      - Test Notes: Notes/test.md
 
 # extra:
 #   social:
